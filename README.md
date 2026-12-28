@@ -7,10 +7,12 @@
 **Switch Windows speakers, headphones, microphones and whole audio setups from your Stream Dock. Turn volume on the knobs, mix programs, push to talk and let games pick their own profile.**
 
 [![Download](https://img.shields.io/badge/⬇_Download-ZIP-2ecc71?style=for-the-badge)](https://github.com/cherry-terry/ajazz-audio-profiles/archive/refs/heads/main.zip)
+[![Live demo](https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge)](https://deck.k10pixel.com/?app=audio-profiles)
 
 ![Device](https://img.shields.io/badge/device-Ajazz_AKP03E_%7C_any_Stream_Dock-3ddc84)
 ![Platform](https://img.shields.io/badge/platform-Windows_10%2F11-0078d4)
 ![No admin](https://img.shields.io/badge/admin_rights-not_needed-3ddc84)
+![Elgato](https://img.shields.io/badge/Elgato_Stream_Deck-coming_soon-f3fe39)
 ![License](https://img.shields.io/github/license/cherry-terry/ajazz-audio-profiles)
 
 <img src="screenshots/keys.png" alt="Audio Profiles keys" width="820">
@@ -144,6 +146,10 @@ GitHub builds it too: every push that changes `source/apmhelper.cpp` runs **Acti
 | **OFFLINE** on a key | The device is unplugged or disabled in Windows sound settings. |
 
 Plugin log: `com.diy.audioprofiles.sdPlugin\plugin\log\plugin.log`
+
+## 🌐 More plugins
+
+Try this plugin in the browser and see the others at [deck.k10pixel.com](https://deck.k10pixel.com/). A version for Elgato Stream Deck is coming soon.
 
 ## 📄 License
 
