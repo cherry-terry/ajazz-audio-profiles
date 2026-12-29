@@ -12,7 +12,7 @@
 ![Device](https://img.shields.io/badge/device-Ajazz_AKP03E_%7C_any_Stream_Dock-3ddc84)
 ![Platform](https://img.shields.io/badge/platform-Windows_10%2F11-0078d4)
 ![No admin](https://img.shields.io/badge/admin_rights-not_needed-3ddc84)
-![Elgato](https://img.shields.io/badge/Elgato_Stream_Deck-coming_soon-f3fe39)
+[![Elgato](https://img.shields.io/badge/Elgato_Stream_Deck-beta-f3fe39)](elgato)
 ![License](https://img.shields.io/github/license/cherry-terry/ajazz-audio-profiles)
 
 <img src="screenshots/keys.png" alt="Audio Profiles keys" width="820">
@@ -149,7 +149,7 @@ Plugin log: `com.diy.audioprofiles.sdPlugin\plugin\log\plugin.log`
 
 ## 🌐 More plugins
 
-Try this plugin in the browser and see the others at [deck.k10pixel.com](https://deck.k10pixel.com/). A version for Elgato Stream Deck is coming soon.
+Try this plugin in the browser and see the others at [deck.k10pixel.com](https://deck.k10pixel.com/). A beta version for Elgato Stream Deck is in the [elgato](elgato) folder, not tested on a real device yet.
 
 ## 📄 License
 

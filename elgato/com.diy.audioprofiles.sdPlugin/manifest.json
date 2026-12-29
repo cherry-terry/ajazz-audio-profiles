@@ -1,0 +1,305 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.diy.audioprofiles",
+  "Name": "Audio Profiles",
+  "Version": "1.1.0.0",
+  "Author": "cherry-terry",
+  "Description": "Switch Windows audio devices and profiles, control volume from the dials, mix programs, push-to-talk and focus mode. Beta for Elgato Stream Deck.",
+  "URL": "https://deck.k10pixel.com/?app=audio-profiles",
+  "Icon": "static/plugin",
+  "Category": "Audio Profiles",
+  "CategoryIcon": "static/category",
+  "CodePath": "plugin/index.js",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "Nodejs": {
+    "Version": "24"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Actions": [
+    {
+      "Name": "Sound Output",
+      "UUID": "com.diy.audioprofiles.output",
+      "Icon": "static/list-output",
+      "Tooltip": "Make this device the default output",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-output",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Microphone",
+      "UUID": "com.diy.audioprofiles.mic",
+      "Icon": "static/list-mic",
+      "Tooltip": "Make this the default microphone; hold to mute",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-mic",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Toggle Profiles",
+      "UUID": "com.diy.audioprofiles.toggle",
+      "Icon": "static/list-toggle",
+      "Tooltip": "Switch between two audio profiles",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-toggle",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Profile",
+      "UUID": "com.diy.audioprofiles.profile",
+      "Icon": "static/list-profile",
+      "Tooltip": "Activate an audio profile",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-profile",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Mic Mute",
+      "UUID": "com.diy.audioprofiles.mute",
+      "Icon": "static/list-mute",
+      "Tooltip": "Mute or unmute the default microphone",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-mute",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Volume",
+      "UUID": "com.diy.audioprofiles.volume",
+      "Icon": "static/list-volume",
+      "Tooltip": "Output or mic volume. Dial: turn to change, press to mute. Key: shows the level, tap to mute",
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-volume",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Volume",
+          "Push": "Mute",
+          "Touch": "Mute"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-volume",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "App Volume",
+      "UUID": "com.diy.audioprofiles.appvol",
+      "Icon": "static/list-appvol",
+      "Tooltip": "Volume of one program. Dial: turn to change, press to mute. Key: tap to mute",
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-appvol",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "App volume",
+          "Push": "Mute",
+          "Touch": "Mute"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-appvol",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Push to Talk",
+      "UUID": "com.diy.audioprofiles.ptt",
+      "Icon": "static/list-ptt",
+      "Tooltip": "Hold to talk: presses a key for Discord (F13 by default) or unmutes the mic while held",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-ptt",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "App Switcher",
+      "UUID": "com.diy.audioprofiles.appswitch",
+      "Icon": "static/list-appswitch",
+      "Tooltip": "Pick a program and change its volume. Press: next program, turn: volume, hold: mute",
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
+      "Encoder": {
+        "Icon": "static/list-appswitch",
+        "layout": "layouts/strip.json",
+        "TriggerDescription": {
+          "Rotate": "Choose program",
+          "Push": "Mute",
+          "Touch": "Mute"
+        }
+      },
+      "States": [
+        {
+          "Image": "static/key-appswitch",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Auto Profile",
+      "UUID": "com.diy.audioprofiles.autoprofile",
+      "Icon": "static/list-autoprofile",
+      "Tooltip": "Switch to a profile when a game starts and back when it closes. Tap to turn on or off",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-autoprofile",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Mic Level",
+      "UUID": "com.diy.audioprofiles.meter",
+      "Icon": "static/list-meter",
+      "Tooltip": "Live microphone level. Tap to mute",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-meter",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Previous Profile",
+      "UUID": "com.diy.audioprofiles.previous",
+      "Icon": "static/list-previous",
+      "Tooltip": "Go back to the previous output and microphone",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-previous",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "Name": "Focus Mode",
+      "UUID": "com.diy.audioprofiles.focus",
+      "Icon": "static/list-focus",
+      "Tooltip": "Only one program stays loud (Discord by default); the rest are turned down until you tap again",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "static/key-focus",
+          "ShowTitle": false
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": false,
+      "DisableAutomaticStates": true,
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    }
+  ]
+}
