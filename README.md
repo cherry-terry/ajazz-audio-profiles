@@ -57,6 +57,10 @@ Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Str
 
 Needs Windows and the Stream Deck app 7.1 or newer. Not tested on a real Elgato device yet: if something does not work, please open an issue.
 
+**Stream Deck +** shows every dial on the touch strip. Turn a dial to change the volume or choose a program. Press it, or tap the strip, to mute.
+
+<img src="screenshots/elgato-touch-strip.png" alt="Touch strip of Stream Deck +: headphones volume, Spotify, Discord and a muted microphone" width="820">
+
 ## 🎛️ Actions
 
 | Action | Tap | Hold (0.5 s) | LED lights when |

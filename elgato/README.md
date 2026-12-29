@@ -9,6 +9,12 @@
 
 Needs Windows and the Stream Deck app 7.1 or newer.
 
+## Touch strip
+
+**Stream Deck +** shows every dial on the touch strip. Turn a dial to change the volume or choose a program. Press it, or tap the strip, to mute.
+
+<img src="../screenshots/elgato-touch-strip.png" alt="Touch strip of Stream Deck +: headphones volume, Spotify, Discord and a muted microphone" width="820">
+
 ## Notes
 
 - Works on keys. On Stream Deck + the dials also control Volume, App Volume and App Switcher.
