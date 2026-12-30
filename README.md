@@ -6,12 +6,13 @@
 
 **Switch Windows speakers, headphones, microphones and whole audio setups from your Stream Dock. Turn volume on the knobs, mix programs, push to talk and let games pick their own profile.**
 
-Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Stream Deck](elgato), in beta.
+Made for the Ajazz AKP03E. Also for MiraBox, VSDinside and [Fifine AmpliGame D6](#which-devices-work), which use the same app. There is also a [version for Elgato Stream Deck](elgato), in beta.
 
 [![Download](https://img.shields.io/badge/⬇_Download-ZIP-2ecc71?style=for-the-badge)](https://github.com/cherry-terry/ajazz-audio-profiles/releases/latest)
 [![Live demo](https://img.shields.io/badge/▶_Live_demo-deck.k10pixel.com-f3fe39?style=for-the-badge)](https://deck.k10pixel.com/?app=audio-profiles)
 [![Downloads](https://img.shields.io/github/downloads/cherry-terry/ajazz-audio-profiles/total?style=for-the-badge&label=downloads&color=2ecc71)](https://github.com/cherry-terry/ajazz-audio-profiles/releases)
 [![Report a problem](https://img.shields.io/badge/Report_a_problem-GitHub-ff6b5e?style=for-the-badge)](https://github.com/cherry-terry/ajazz-audio-profiles/issues/new)
+[<img src="screenshots/fifine.png" height="28" alt="Fifine AmpliGame D6">](#which-devices-work)
 
 ![Device](https://img.shields.io/badge/device-Ajazz_AKP03E_%7C_any_Stream_Dock-3ddc84)
 ![Platform](https://img.shields.io/badge/platform-Windows_10%2F11-0078d4)
@@ -39,9 +40,29 @@ Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Str
 - 📈 **Mic level** meter and a **Previous profile** key.
 - 🪶 **Nothing to install**: no admin rights, no account. The bundled helper starts and stops with the plugin.
 
+## Which devices work
+
+| Device | Knobs | Status |
+|---|---|---|
+| Ajazz AKP03E | 3 | Tested |
+| Other Ajazz, MiraBox and VSDinside devices with the Stream Dock app | depends on the model | Should work, not tested |
+| Fifine AmpliGame D6 with the fifine Control Deck app | none | Should work, not tested |
+| Elgato Stream Deck | only Stream Deck + | [Beta](elgato), not tested on a device |
+
+### No knobs on your device?
+
+Switching devices and profiles, push to talk and the rest work from keys. **Changing the volume needs a knob**:
+
+| What you want | With a knob | With keys only |
+|---|---|---|
+| Change the volume of a device or a program | Turn **Volume** or **App Volume** | Not available |
+| Mute it | Press | Tap the same action on a key |
+| See the volume | On a key with the same action | On a key with the same action |
+| Choose a program | Turn **App Switcher** | Tap **App Switcher** to go to the next one, hold to mute it |
+
 ## 📦 Installation
 
-### Ajazz and other Stream Dock devices
+### Ajazz, MiraBox, VSDinside and Fifine
 
 > [!IMPORTANT]
 > Quit Stream Dock completely, including the tray icon, before copying files.
@@ -50,6 +71,8 @@ Works with Ajazz AKP03E and Stream Dock. There is also a [version for Elgato Str
    `%APPDATA%\HotSpot\StreamDock\plugins\`
 2. Start Stream Dock.
 3. Drag actions from the **Audio Profiles** category onto your keys.
+
+On a Fifine D6 the app is called **fifine Control Deck** (3.10.188 or newer). The folder and the steps are the same.
 
 ### Elgato Stream Deck (beta)
 
