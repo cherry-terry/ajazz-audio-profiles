@@ -1,0 +1,292 @@
+{
+  "UUID": "com.ulanzi.ulanzistudio.diyaudioprofiles",
+  "Name": "Audio Profiles",
+  "Version": "1.1.0",
+  "Author": "DIY",
+  "Description": "Switch Windows audio devices and profiles, control volume from the dials, mix programs, push-to-talk and focus mode. Beta for Ulanzi decks.",
+  "Icon": "static/plugin.png",
+  "Category": "Audio Profiles",
+  "CategoryIcon": "static/plugin.png",
+  "CodePath": "plugin/index.js",
+  "Type": "JavaScript",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Actions": [
+    {
+      "Name": "Sound Output",
+      "UUID": "com.ulanzi.ulanzistudio.diyaudioprofiles.output",
+      "Icon": "static/list-output.png",
+      "Tooltip": "Make this device the default output",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Sound Output",
+          "Image": "static/output.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Microphone",
+      "UUID": "com.ulanzi.ulanzistudio.diyaudioprofiles.mic",
+      "Icon": "static/list-mic.png",
+      "Tooltip": "Make this the default microphone; hold to mute",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Microphone",
+          "Image": "static/mic.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Toggle Profiles",
+      "UUID": "com.ulanzi.ulanzistudio.diyaudioprofiles.toggle",
+      "Icon": "static/list-toggle.png",
+      "Tooltip": "Switch between two audio profiles",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Toggle Profiles",
+          "Image": "static/toggle.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Profile",
+      "UUID": "com.ulanzi.ulanzistudio.diyaudioprofiles.profile",
+      "Icon": "static/list-profile.png",
+      "Tooltip": "Activate an audio profile",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Profile",
+          "Image": "static/profile.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Mic Mute",
+      "UUID": "com.ulanzi.ulanzistudio.diyaudioprofiles.mute",
+      "Icon": "static/list-mute.png",
+      "Tooltip": "Mute or unmute the default microphone",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Mic Mute",
+          "Image": "static/mute.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Volume",
+      "UUID": "com.ulanzi.ulanzistudio.diyaudioprofiles.volume",
+      "Icon": "static/list-volume.png",
+      "Tooltip": "Output or mic volume. Dial: turn to change, press to mute. Key: shows the level, tap to mute",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Volume",
+          "Image": "static/volume.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
+      "Devices": [],
+      "Encoder": {
+        "layout": "$UA1"
+      }
+    },
+    {
+      "Name": "App Volume",
+      "UUID": "com.ulanzi.ulanzistudio.diyaudioprofiles.appvol",
+      "Icon": "static/list-appvol.png",
+      "Tooltip": "Volume of one program. Dial: turn to change, press to mute. Key: tap to mute",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "App Volume",
+          "Image": "static/appvol.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
+      "Devices": [],
+      "Encoder": {
+        "layout": "$UA1"
+      }
+    },
+    {
+      "Name": "Push to Talk",
+      "UUID": "com.ulanzi.ulanzistudio.diyaudioprofiles.ptt",
+      "Icon": "static/list-ptt.png",
+      "Tooltip": "Hold to talk: presses a key for Discord (F13 by default) or unmutes the mic while held",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Push to Talk",
+          "Image": "static/ptt.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "App Switcher",
+      "UUID": "com.ulanzi.ulanzistudio.diyaudioprofiles.appswitch",
+      "Icon": "static/list-appswitch.png",
+      "Tooltip": "Pick a program and change its volume. Press: next program, turn: volume, hold: mute",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "App Switcher",
+          "Image": "static/appswitch.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad",
+        "Encoder"
+      ],
+      "Devices": [],
+      "Encoder": {
+        "layout": "$UA1"
+      }
+    },
+    {
+      "Name": "Auto Profile",
+      "UUID": "com.ulanzi.ulanzistudio.diyaudioprofiles.autoprofile",
+      "Icon": "static/list-autoprofile.png",
+      "Tooltip": "Switch to a profile when a game starts and back when it closes. Tap to turn on or off",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Auto Profile",
+          "Image": "static/autoprofile.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Mic Level",
+      "UUID": "com.ulanzi.ulanzistudio.diyaudioprofiles.meter",
+      "Icon": "static/list-meter.png",
+      "Tooltip": "Live microphone level. Tap to mute",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Mic Level",
+          "Image": "static/meter.png"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Previous Profile",
+      "UUID": "com.ulanzi.ulanzistudio.diyaudioprofiles.previous",
+      "Icon": "static/list-previous.png",
+      "Tooltip": "Go back to the previous output and microphone",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Previous Profile",
+          "Image": "static/previous.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    },
+    {
+      "Name": "Focus Mode",
+      "UUID": "com.ulanzi.ulanzistudio.diyaudioprofiles.focus",
+      "Icon": "static/list-focus.png",
+      "Tooltip": "Only one program stays loud (Discord by default); the rest are turned down until you tap again",
+      "PropertyInspectorPath": "propertyInspector/index.html",
+      "state": 0,
+      "States": [
+        {
+          "Name": "Focus Mode",
+          "Image": "static/focus.png"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "DisableAutomaticStates": true,
+      "Controllers": [
+        "Keypad"
+      ],
+      "Devices": []
+    }
+  ]
+}
