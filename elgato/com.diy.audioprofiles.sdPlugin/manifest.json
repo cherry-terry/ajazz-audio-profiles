@@ -4,7 +4,7 @@
   "Name": "Audio Profiles",
   "Version": "1.1.0.0",
   "Author": "cherry-terry",
-  "Description": "Switch Windows audio devices and profiles, control volume from the dials, mix programs, push-to-talk and focus mode. Beta for Elgato Stream Deck.",
+  "Description": "Switch Windows audio devices and profiles, control volume from the dials, mix programs, push-to-talk and focus mode.",
   "URL": "https://deck.k10pixel.com/?app=audio-profiles",
   "Icon": "static/plugin",
   "Category": "Audio Profiles",

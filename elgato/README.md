@@ -1,6 +1,6 @@
-# Audio Profiles for Elgato Stream Deck (beta)
+# Audio Profiles for Elgato Stream Deck
 
-**Not tested on a real Stream Deck yet.** It passed the Elgato validator and tests on a simulated Stream Deck. If something does not work, please [open an issue](https://github.com/cherry-terry/ajazz-audio-profiles/issues/new).
+Tested in the Stream Deck app with Stream Deck Mobile. If something does not work, please [open an issue](https://github.com/cherry-terry/ajazz-audio-profiles/issues/new).
 
 ## Install
 
